@@ -62,6 +62,7 @@ Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
 - **You're a standard user on it.** Homebrew and Xcode install without a password, but `sudo` doesn't work. Need administrator rights? Say so when you order. You get your own macOS inside that Mac instead, for the same price, with less memory. Docker Desktop, Android emulators and the App Store don't work in that one.
 - **The Mac is in Calgary, Canada.** None free right now? Pre-order the next one: you pay when you order, and it's yours within 24 hours, or you automatically get all of your money back.
 - **Apple's rules:** one customer per Mac, for at least 24 hours, and only to develop software.
+- **Looking for a Mac mini M4?** Ours is the M6, the newer one, with 12 processor cores instead of 10. If it has to be an M4, [see who has one free right now](https://roomier.dev/mac/available-now?from=github).
 - **Do you only need an hour?** Then [NoMac](https://nomac.app/) costs less. [Who else lets an agent order a Mac](https://roomier.dev/mac/rent-a-mac-from-the-command-line).
 
 [What you get](https://roomier.dev/docs/macs) · [Terms for Macs](https://roomier.dev/terms/macs) · [Refunds](https://roomier.dev/refunds)
