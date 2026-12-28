@@ -1,0 +1,11 @@
+{
+  "name": "rent-a-mac",
+  "version": "1.0.15",
+  "description": "Rent a Mac mini M6 for Xcode builds, iOS Simulator, and real Safari. Check live stock and prices without an account, US$15/day.",
+  "mcpServers": {
+    "rent-a-mac": {
+      "httpUrl": "https://available.roomier.dev/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

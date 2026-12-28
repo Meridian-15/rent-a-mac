@@ -32,6 +32,12 @@ No key and no sign-in. It has one tool, `rent_mac`, which lists what's available
 claude mcp add --transport http rent-a-mac https://available.roomier.dev/mcp
 ```
 
+In Gemini CLI it's an extension:
+
+```sh
+gemini extensions install https://github.com/Meridian-15/rent-a-mac
+```
+
 For any other client, add this remote server (Streamable HTTP), or copy [`.mcp.json`](.mcp.json):
 
 ```text
