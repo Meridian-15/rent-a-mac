@@ -1,6 +1,6 @@
 # Rent a Mac by the day from an AI agent
 
-Your agent needs macOS and you don't have a Mac: for an Xcode build, for real Safari, for a Mac app. It checks which Mac is available and gives you one link. You see the price and pay, and your agent is in over SSH, usually about 2 minutes later.
+Your agent needs macOS and you don't have a Mac: for an Xcode build, for real Safari, for a Mac app. It checks which Mac is available and gives you one link. You see the price and pay, and your agent is in over SSH, usually about a minute later.
 
 | A day | A week | A month |
 | --- | --- | --- |
