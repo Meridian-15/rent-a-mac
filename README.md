@@ -1,12 +1,12 @@
 # Rent a Mac by the day from an AI agent
 
-Your agent needs macOS and you don't have a Mac: for an Xcode build, for real Safari, for a Mac app. It checks which Mac is available and gives you one link. You see the price and pay, and your agent is in over SSH, usually about a minute later.
+Your agent needs macOS and you don't have a Mac: for an Xcode build, for real Safari, for a Mac app. It checks which Mac is available and gives you one link. You see the price and pay, and your agent is in over SSH, usually about 2 minutes later.
 
 | A day | A week | A month |
 | --- | --- | --- |
 | US$15 | US$59 | US$139 |
 
-It's a Mac mini M6 that nobody else is on, and you're the administrator. Cancel anytime, and you only pay for the days you had it. Tax is added in the US and Canada. You can also [order it yourself](https://roomier.dev/mac/order?for=day&from=github).
+It's a whole Mac mini M6 with 16 GB of memory. Nobody else is on it. Cancel anytime, and you only pay for the days you had it. Tax is added in the US and Canada. You can also [order it yourself](https://roomier.dev/mac/order?for=day&from=github).
 
 Is one available right now, and what's in it?
 
@@ -59,7 +59,7 @@ Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
 ## Before you pay
 
 - **Xcode isn't on it,** because it takes your own Apple account. [One paste installs it](https://roomier.dev/docs/runner#xcode) in about five minutes, plus signing in.
-- **Docker Desktop, Android emulators and the Mac App Store don't work on it.**
+- **You're a standard user on it.** Homebrew and Xcode install without a password, but `sudo` doesn't work. Need administrator rights? Say so when you order. You get your own macOS inside that Mac instead, for the same price, with less memory. Docker Desktop, Android emulators and the App Store don't work in that one.
 - **The Mac is in Calgary, Canada.** None free right now? Pre-order the next one: you pay when you order, and it's yours within 24 hours, or you automatically get all of your money back.
 - **Apple's rules:** one customer per Mac, for at least 24 hours, and only to develop software.
 - **Do you only need an hour?** Then [NoMac](https://nomac.app/) costs less. [Who else lets an agent order a Mac](https://roomier.dev/mac/rent-a-mac-from-the-command-line).
