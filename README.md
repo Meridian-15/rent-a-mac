@@ -60,7 +60,7 @@ Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
 
 - **Xcode isn't on it,** because it takes your own Apple account. [One paste installs it](https://roomier.dev/docs/runner#xcode) in about five minutes, plus signing in.
 - **Docker Desktop, Android emulators and the Mac App Store don't work on it.**
-- **We have one Mac, in Calgary, Canada.** While somebody else has it, you can only order a month, and you pay when you get yours.
+- **The Mac is in Calgary, Canada.** None free right now? Then you can order a month, and you pay when you get yours.
 - **Apple's rules:** one customer per Mac, for at least 24 hours, and only to develop software.
 - **Do you only need an hour?** Then [NoMac](https://nomac.app/) costs less. [Who else lets an agent order a Mac](https://roomier.dev/mac/rent-a-mac-from-the-command-line).
 
