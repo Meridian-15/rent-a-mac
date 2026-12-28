@@ -1,0 +1,71 @@
+# Rent a Mac by the day from an AI agent
+
+Your agent needs macOS and you don't have a Mac: for an Xcode build, for real Safari, for a Mac app. It checks which Mac is available and gives you one link. You see the price and pay, and your agent is in over SSH, usually about a minute later.
+
+| A day | A week | A month |
+| --- | --- | --- |
+| US$15 | US$59 | US$139 |
+
+It's a Mac mini M6 that nobody else is on, and you're the administrator. Cancel anytime, and you only pay for the days you had it. Tax is added in the US and Canada. You can also [order it yourself](https://roomier.dev/mac/order?for=day&from=github).
+
+Is one available right now, and what's in it?
+
+```sh
+curl https://roomier.dev/v1/macs
+```
+
+## From the command line
+
+```sh
+npx -y roomier mac                    # what's available and what it costs
+npx -y roomier mac small --for day    # a link for a person. Nothing is charged yet
+npx -y roomier ssh -- sw_vers         # once it's paid: your agent is on the Mac
+```
+
+You don't need an account to look or to get the link. `--for` takes `day`, `week` or `month`. A day and a week end on their own. A month renews until you cancel it.
+
+## As an MCP server
+
+No key and no sign-in. It has one tool, `rent_mac`, which lists what's available and gives the link where a person orders.
+
+```sh
+claude mcp add --transport http rent-a-mac https://available.roomier.dev/mcp
+```
+
+For any other client, add this remote server (Streamable HTTP), or copy [`.mcp.json`](.mcp.json):
+
+```text
+https://available.roomier.dev/mcp
+```
+
+## As a skill
+
+```sh
+npx skills add Meridian-15/rent-a-mac
+```
+
+This one isn't only about us. Your agent first checks whether you need a whole Mac at all. If you do, it compares more than 25 companies that rent them out, from [a list we check every ten minutes](https://roomier.dev/mac/available-now), and tells you the total for your days.
+
+## Tell your agent
+
+```text
+I need a Mac for a day. Run `npx -y roomier mac` and tell me what's
+available and what it costs. If you can't get one for a day, stop there.
+Otherwise run `npx -y roomier mac small --for day` and give me
+the link. Don't open it yourself. I decide whether to pay.
+Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
+```
+
+## Before you pay
+
+- **Xcode isn't on it,** because it takes your own Apple account. [One paste installs it](https://roomier.dev/docs/runner#xcode) in about five minutes, plus signing in.
+- **Docker Desktop, Android emulators and the Mac App Store don't work on it.**
+- **We have one Mac, in Calgary, Canada.** While somebody else has it, you can only order a month, and you pay when you get yours.
+- **Apple's rules:** one customer per Mac, for at least 24 hours, and only to develop software.
+- **Do you only need an hour?** Then [NoMac](https://nomac.app/) costs less. [Who else lets an agent order a Mac](https://roomier.dev/mac/rent-a-mac-from-the-command-line).
+
+[What you get](https://roomier.dev/docs/macs) · [Terms for Macs](https://roomier.dev/terms/macs) · [Refunds](https://roomier.dev/refunds)
+
+## Who we are
+
+Roomier is made by Meridian 15 Ltd. in Calgary, Canada. Write to hello@roomier.dev. We aren't connected to Apple.

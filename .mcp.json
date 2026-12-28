@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rent-a-mac": {
+      "type": "http",
+      "url": "https://available.roomier.dev/mcp"
+    }
+  }
+}
