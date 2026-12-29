@@ -75,8 +75,8 @@ Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
 
 ## Before you pay
 
-- **Xcode isn't preinstalled,** because Apple requires your own Apple account. Git, Homebrew, and Node.js are on it, and [one paste installs Xcode](https://roomier.dev/docs/runner?from=github#xcode) in about five minutes after you sign in.
-- **Standard user, no `sudo`.** Homebrew and Xcode install without a password. If you need administrator rights, say so when ordering (or pass `--sudo` in the CLI) and you get your own macOS inside that Mac for the same price, with 12 GB of memory and 88 GB free (Docker Desktop, Android emulators, and the App Store don't run in that mode).
+- **Xcode 27.3 and the iPhone simulator are already on it,** ready to build, with Git, Homebrew, and Node.js. A build needs no Apple account. You only need one to sign and publish your app. [Need another version?](https://roomier.dev/docs/runner?from=github#xcode)
+- **Standard user, no `sudo`.** Xcode, the iPhone simulator, and Homebrew all work without it. If you need administrator rights, say so when ordering (or pass `--sudo` in the CLI) and you get your own macOS inside that Mac for the same price, with 12 GB of memory and 58 GB free (Docker Desktop, Android emulators, and the App Store don't run in that mode).
 - **Location and delivery.** The Mac is in Calgary, Canada, and is usually yours in about a minute, 24 hours at the latest. When all Macs are rented, you can pre-order the next one: yours within 24 hours or an automatic full refund.
 - **Apple's rules.** One customer per Mac, at least 24 hours, and only for writing, building, and testing software. As a GitHub Actions runner: private repositories only.
 - **Looking for a Mac mini M4?** Ours is the newer M6 (12 cores). If you specifically need an M4, [see who has an M4 available and what it costs](https://roomier.dev/mac/rent-a-mac-mini-m4?from=github).

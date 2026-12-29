@@ -13,7 +13,7 @@ This extension connects to `https://available.roomier.dev/mcp` with no key and n
 - Whole Mac mini M6 in Calgary, nobody else on it: 12 cores, 16 GB of memory, 245 GB of disk (130 GB free).
 - US$15/day, US$59/week, US$139/month, cancel any day. You only pay for the days you had it.
 - Desktop in the browser and SSH, usually ready in about a minute (24 hours at the latest).
-- Git, Homebrew, and Node.js are preinstalled. Xcode is not preinstalled because it needs the user's own Apple account; one paste installs it in about five minutes.
+- Xcode 27.3, the iPhone simulator, Git, Homebrew, and Node.js are preinstalled. A build needs no Apple account; signing and publishing an app do.
 - Standard user by default (no `sudo`). If the user needs administrator rights, pass `"sudo": true` when ordering; they get their own macOS inside that Mac at the same price with 12 GB of memory.
 - Once rented, run `npx -y roomier up` in an iPhone app folder to build and open it in the Simulator in the browser, or `npx -y roomier ssh -- <command>` for shell access.
 - Only for developing, building, and testing software. As a GitHub Actions runner, private repositories only.
