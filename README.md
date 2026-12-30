@@ -53,7 +53,7 @@ https://available.roomier.dev/mcp
 npx skills add Meridian-15/rent-a-mac
 ```
 
-This skill works even if you never rent from us. Your agent first checks whether a free CI option (Expo, Codemagic, or GitHub Actions) already solves the task. If you do need a whole Mac, it compares 25+ cloud Mac providers from [our live availability list](https://roomier.dev/mac/available-now?from=github) (checked every ten minutes) and calculates the total for your exact duration.
+This skill works even if you never rent from us. Your agent first checks whether a free CI option (Expo, Codemagic, or GitHub Actions) already solves the task. If you do need a whole Mac, it compares 38+ cloud Mac providers from [our live availability list](https://roomier.dev/mac/available-now?from=github) (checked every ten minutes) and [46 hosts on refund, ID, and Xcode policies](https://roomier.dev/mac/cloud-mac-hosts-compared?from=github), and calculates the total for your exact duration.
 
 ## Prompt for your agent
 
@@ -71,12 +71,14 @@ Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
 - [Run the iOS Simulator on Windows](https://roomier.dev/mac/ios-simulator-on-windows?from=github)
 - [Build and sign an Electron or Tauri Mac app from Windows or Linux](https://roomier.dev/mac/electron-tauri-app-without-a-mac?from=github)
 - [Test in real Safari from Windows or Linux](https://roomier.dev/safari?from=github)
+- [Mac mini M6 vs GitHub Actions macOS runner](https://roomier.dev/mac/mac-mini-m6-vs-github-macos-runner?from=github): 4 to 13x faster across 9 timed steps on three open iOS apps on December 30, 2026 (NetNewsWire clean build 18 s vs 189 s median, 129 to 210 s across four GitHub runs; whole script 3 min 9 s vs 35 min; GitHub's Macs are free in public repos; MIT script in [Meridian-15/ios-build-times](https://github.com/Meridian-15/ios-build-times))
+- [46 cloud Mac hosts compared on refunds, ID checks, Xcode, and admin rights](https://roomier.dev/mac/cloud-mac-hosts-compared?from=github)
 - [Rent a Mac for a day: what to have ready first](https://roomier.dev/mac/rent-a-mac-for-a-day?from=github)
 
 ## Before you pay
 
 - **Xcode 27.3 and the iPhone simulator are already on it,** ready to build, with Git, Homebrew, and Node.js. A build needs no Apple account. You only need one to sign and publish your app. [Need another version?](https://roomier.dev/docs/runner?from=github#xcode)
-- **Standard user, no `sudo`.** Xcode, the iPhone simulator, and Homebrew all work without it. If you need administrator rights, say so when ordering (or pass `--sudo` in the CLI) and you get your own macOS inside that Mac for the same price, with 12 GB of memory and 58 GB free (Docker Desktop, Android emulators, and the App Store don't run in that mode).
+- **Standard user, no `sudo`.** Xcode, the iPhone simulator, and Homebrew all work without it. If you need administrator rights, say so when ordering (or pass `--sudo` in the CLI) and you get your own macOS inside that Mac for the same price, with 12 GB of memory and 52 GB free (Docker Desktop, Android emulators, and the App Store don't run in that mode).
 - **Location and delivery.** The Mac is in Calgary, Canada, and is usually yours in about a minute, 24 hours at the latest. When all Macs are rented, you can pre-order the next one: yours within 24 hours or an automatic full refund.
 - **Apple's rules.** One customer per Mac, at least 24 hours, and only for writing, building, and testing software. As a GitHub Actions runner: private repositories only.
 - **Looking for a Mac mini M4?** Ours is the newer M6 (12 cores). If you specifically need an M4, [see who has an M4 available and what it costs](https://roomier.dev/mac/rent-a-mac-mini-m4?from=github).
