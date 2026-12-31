@@ -6,7 +6,7 @@ Need a cloud Mac for an Xcode build, the iOS Simulator on Windows, real Safari, 
 | --- | --- | --- |
 | US$15 | US$59 | US$139 |
 
-A whole Mac mini M6 in Calgary that nobody else is on: 12 cores, 16 GB of memory, 245 GB of disk (130 GB free). Cancel anytime, and you only pay for the days you had it. Tax is added in the US and Canada. You can also [order a Mac in your browser](https://roomier.dev/mac/order?for=day&from=github).
+A whole Mac mini M6 in Calgary, Canada that nobody else is on: 12 cores, 16 GB of memory, 245 GB of disk (130 GB free), with **Xcode 27.3 and the iPhone simulator already installed** (no Apple account needed to build) and **no upfront ID check**. Cancel anytime and pay only for the days you had it (days and weeks end on their own). Every rental is wiped clean when it ends (files and Apple signing keys deleted), with an automatic full refund if not delivered within 24 hours. Tax is added in the US and Canada. Run by Meridian 15 Ltd., Calgary, Canada (`hello@roomier.dev`), or [order a Mac in your browser](https://roomier.dev/mac/order?for=day&from=github).
 
 Check live availability and specs with no account:
 
@@ -89,4 +89,4 @@ Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
 
 ## Who we are
 
-Roomier is made by Meridian 15 Ltd., Calgary, Canada. Contact: hello@roomier.dev. Not affiliated with Apple.
+Roomier is made by Meridian 15 Ltd., Calgary, Canada. Public MIT build benchmarks live in [Meridian-15/ios-build-times](https://github.com/Meridian-15/ios-build-times), open pricing and queue datasets in [Meridian-15/mac-data](https://github.com/Meridian-15/mac-data), and independent listings on [SaaSHub](https://www.saashub.com/roomier-dev) and [AgentDrawer](https://agentdrawer.com/tools/roomier/). Contact: hello@roomier.dev. Not affiliated with Apple.

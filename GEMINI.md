@@ -14,7 +14,8 @@ This extension connects to `https://available.roomier.dev/mcp` with no key and n
 - US$15/day, US$59/week, US$139/month, cancel any day. You only pay for the days you had it.
 - Desktop in the browser and SSH, usually ready in about a minute (24 hours at the latest).
 - Xcode 27.3, the iPhone simulator, Git, Homebrew, and Node.js are preinstalled. A build needs no Apple account; signing and publishing an app do.
-- Standard user by default (no `sudo`). If the user needs administrator rights, pass `"sudo": true` when ordering; they get their own macOS inside that Mac at the same price with 12 GB of memory.
+- Standard user by default (no `sudo`). If the user needs administrator rights, pass `"sudo": true` when ordering; they get their own macOS inside that Mac at the same price with less memory.
+- No upfront ID check. Every rental is wiped clean when it ends (files and Apple signing keys deleted), with an automatic full refund if not delivered within 24 hours. Run by Meridian 15 Ltd., Calgary, Canada (`hello@roomier.dev`).
 - Once rented, run `npx -y roomier up` in an iPhone app folder to build and open it in the Simulator in the browser, or `npx -y roomier ssh -- <command>` for shell access.
 - Only for developing, building, and testing software. As a GitHub Actions runner, private repositories only.
 
