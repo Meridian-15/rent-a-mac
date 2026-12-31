@@ -67,6 +67,7 @@ Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
 
 ## Guides by task
 
+- [Codex Cloud made your iPhone app? How to build and install it without a Mac](https://roomier.dev/mac/ios-app-without-a-mac?from=github#codex-made-my-iphone-app-how-do-i-get-it-on-my-phone) (with our free MIT SwiftUI GitHub Actions template in [Meridian-15/swiftui-ios-without-a-mac](https://github.com/Meridian-15/swiftui-ios-without-a-mac))
 - [Build an iPhone app without a Mac](https://roomier.dev/mac/ios-app-without-a-mac?from=github), including when free cloud builds are enough
 - [Run the iOS Simulator on Windows](https://roomier.dev/mac/ios-simulator-on-windows?from=github)
 - [Build and sign an Electron or Tauri Mac app from Windows or Linux](https://roomier.dev/mac/electron-tauri-app-without-a-mac?from=github)
