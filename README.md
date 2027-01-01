@@ -53,7 +53,7 @@ https://available.roomier.dev/mcp
 npx skills add Meridian-15/rent-a-mac
 ```
 
-This skill works even if you never rent from us. Your agent first checks whether a free CI option (Expo, Codemagic, or GitHub Actions) already solves the task. If you do need a whole Mac, it compares 38+ cloud Mac providers from [our live availability list](https://roomier.dev/mac/available-now?from=github) (checked every ten minutes) and [46 hosts on refund, ID, and Xcode policies](https://roomier.dev/mac/cloud-mac-hosts-compared?from=github), and calculates the total for your exact duration.
+This skill works even if you never rent from us. Your agent first checks whether a free CI option (Expo, Codemagic, or GitHub Actions) already solves the task. If you do need a whole Mac, it compares 45 cloud Mac providers (210 prices) from [our live availability list](https://roomier.dev/mac/available-now?from=github) (checked every ten minutes) and [46 hosts on refund, ID, and Xcode policies](https://roomier.dev/mac/cloud-mac-hosts-compared?from=github), and calculates the total for your exact duration.
 
 ## Prompt for your agent
 
@@ -77,7 +77,7 @@ For ongoing iOS CI runners or 24/7 coding agents (Claude Code, Codex). Sorted by
 | Bookingmac | M4, 16 GB | $140/mo | $5.83/day | 24h minimum; payment fee applies on short rentals |
 | Scaleway | M4-S, 16 GB (Paris) | €169/mo | €6/24h (€0.25/hr) | Raised from €149/mo on January 1, 2027 (M4-XL €369/mo) |
 
-Full 38+ host table with live 10-minute stock checks: [Mac mini rental prices](https://roomier.dev/mac/mac-mini-rental-prices?from=github) and [who has a Mac free right now](https://roomier.dev/mac/available-now?from=github).
+Full 45-provider (210-price) table with live 10-minute stock checks: [Mac mini rental prices](https://roomier.dev/mac/mac-mini-rental-prices?from=github) and [who has a Mac free right now](https://roomier.dev/mac/available-now?from=github).
 
 ## Guides by task
 
@@ -91,6 +91,8 @@ Full 38+ host table with live 10-minute stock checks: [Mac mini rental prices](h
 - [Build an iPhone app without a Mac](https://roomier.dev/mac/ios-app-without-a-mac?from=github), including when free cloud builds are enough
 - [Run the iOS Simulator on Windows](https://roomier.dev/mac/ios-simulator-on-windows?from=github)
 - [Build and sign an Electron or Tauri Mac app from Windows or Linux](https://roomier.dev/mac/electron-tauri-app-without-a-mac?from=github)
+- [Best cloud Mac mini hosting: 18 hosts' monthly terms and early cancellation](https://roomier.dev/mac/best-cloud-mac-hosting?from=github)
+- [Port a Chrome extension to Safari without a Mac](https://roomier.dev/mac/chrome-extension-to-safari-without-mac?from=github)
 - [Test in real Safari from Windows or Linux](https://roomier.dev/safari?from=github)
 - [Mac mini M6 vs GitHub Actions macOS runner](https://roomier.dev/mac/mac-mini-m6-vs-github-macos-runner?from=github): 4 to 13x faster across 9 timed steps on three open iOS apps on December 30, 2026 (NetNewsWire clean build 18 s vs 189 s three-run median on `xcode-27`: 139, 189, and 210 s, with a fourth traced run at 129 s; whole script 3 min 9 s vs 35 min 9 s; GitHub's Macs are free in public repos; MIT script in [Meridian-15/ios-build-times](https://github.com/Meridian-15/ios-build-times))
 - [46 cloud Mac hosts compared on refunds, ID checks, Xcode, and admin rights](https://roomier.dev/mac/cloud-mac-hosts-compared?from=github)
