@@ -71,10 +71,10 @@ For ongoing iOS CI runners or 24/7 coding agents (Claude Code, Codex). Sorted by
 
 | Host | Machine | Monthly | Day / min | Notes |
 | --- | --- | --- | --- | --- |
-| MacRun | M4, 16 GB | US$119/mo | US$15/day | No prorated monthly refunds after day 3 |
-| MacRun | M6, 16 GB | US$139/mo | US$15/day | No prorated monthly refunds after day 3 |
-| Roomier | M6, 16 GB (Calgary) | US$139/mo | US$15/day | Cancel anytime, pay only for days used; Xcode 27.3 preinstalled; no ID check |
-| Bookingmac | M4, 16 GB | US$140/mo | US$5.83/day | 24h minimum; payment fee applies on short rentals |
+| MacRun | M4, 16 GB | $119/mo | $15/day | No prorated monthly refunds after day 3 |
+| MacRun | M6, 16 GB | $139/mo | $15/day | No prorated monthly refunds after day 3 |
+| Roomier | M6, 16 GB (Calgary) | US$139/month | US$15/day | Cancel anytime, pay only for days used; Xcode 27.3 preinstalled; no ID check |
+| Bookingmac | M4, 16 GB | $140/mo | $5.83/day | 24h minimum; payment fee applies on short rentals |
 | Scaleway | M4-S, 16 GB (Paris) | €169/mo | €6/24h (€0.25/hr) | Raised from €149/mo on January 1, 2027 (M4-XL €369/mo) |
 
 Full 38+ host table with live 10-minute stock checks: [Mac mini rental prices](https://roomier.dev/mac/mac-mini-rental-prices?from=github) and [who has a Mac free right now](https://roomier.dev/mac/available-now?from=github).
