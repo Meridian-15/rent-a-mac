@@ -82,6 +82,8 @@ Full 38+ host table with live 10-minute stock checks: [Mac mini rental prices](h
 ## Guides by task
 
 - [Scaleway Mac mini alternatives and live stock](https://roomier.dev/mac/scaleway-mac-mini-out-of-stock?from=github)
+- [GitHub Actions macOS job queued? Five free fixes and live runner waits](https://roomier.dev/mac/github-actions-macos-queued?from=github)
+- [Cheapest Mac for Xcode 27: buy an M1 or rent an M6?](https://roomier.dev/mac/cheapest-mac-for-xcode-27?from=github)
 - [Dedicated Mac mini as a GitHub Actions runner](https://roomier.dev/mac/mac-mini-as-a-github-runner?from=github)
 - [Dedicated Mac mini for Claude Code and coding agents](https://roomier.dev/mac/mac-mini-for-claude-code?from=github)
 - [Which cloud Mac can you cancel early?](https://roomier.dev/mac/cancel-cloud-mac-early?from=github)
