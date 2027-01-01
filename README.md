@@ -6,7 +6,7 @@ Need a cloud Mac for an Xcode build, the iOS Simulator on Windows, real Safari, 
 | --- | --- | --- |
 | US$15 | US$59 | US$139 |
 
-A whole Mac mini M6 in Calgary, Canada that nobody else is on: 12 cores, 16 GB of memory, 245 GB of disk (130 GB free), with **Xcode 27.3 and the iPhone simulator already installed** (no Apple account needed to build) and **no upfront ID check**. Cancel anytime and pay only for the days you had it (days and weeks end on their own). Every rental is wiped clean when it ends (files and Apple signing keys deleted), with an automatic full refund if not delivered within 24 hours. Tax is added in the US and Canada. Run by Meridian 15 Ltd., Calgary, Canada (`hello@roomier.dev`), or [order a Mac in your browser](https://roomier.dev/mac/order?for=day&from=github).
+A whole Mac mini M6 in Calgary, Canada that nobody else is on: 12 cores, 16 GB of memory, 245 GB of disk (130 GB free), with **Xcode 27.3 and the iPhone simulator already installed** (no Apple account needed to build) and **no upfront ID check**. Cancel anytime and pay only for the days you had it (days and weeks end on their own). Every rental is wiped clean when it ends (files and Apple signing keys deleted, or check "Wipe it right away" when ending early), with an automatic full refund if not delivered within 24 hours. Tax is added in the US and Canada. Run by Meridian 15 Ltd., Calgary, Canada (`hello@roomier.dev`): order in your browser [for a day (US$15)](https://roomier.dev/mac/order?for=day&from=github) or [for a month (US$139)](https://roomier.dev/mac/order?for=month&from=github).
 
 Check live availability and specs with no account:
 
@@ -65,8 +65,26 @@ the link. Don't open it yourself. I decide whether to pay.
 Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
 ```
 
+## Monthly dedicated Mac mini comparison (checked January 1, 2027)
+
+For ongoing iOS CI runners or 24/7 coding agents (Claude Code, Codex). Sorted by monthly price, lowest first, alphabetical on ties; prices from each host's own page or API on January 1, 2027:
+
+| Host | Machine | Monthly | Day / min | Notes |
+| --- | --- | --- | --- | --- |
+| MacRun | M4, 16 GB | US$119/mo | US$15/day | No prorated monthly refunds after day 3 |
+| MacRun | M6, 16 GB | US$139/mo | US$15/day | No prorated monthly refunds after day 3 |
+| Roomier | M6, 16 GB (Calgary) | US$139/mo | US$15/day | Cancel anytime, pay only for days used; Xcode 27.3 preinstalled; no ID check |
+| Bookingmac | M4, 16 GB | US$140/mo | US$5.83/day | 24h minimum; payment fee applies on short rentals |
+| Scaleway | M4-S, 16 GB (Paris) | €169/mo | €6/24h (€0.25/hr) | Raised from €149/mo on January 1, 2027 (M4-XL €369/mo) |
+
+Full 38+ host table with live 10-minute stock checks: [Mac mini rental prices](https://roomier.dev/mac/mac-mini-rental-prices?from=github) and [who has a Mac free right now](https://roomier.dev/mac/available-now?from=github).
+
 ## Guides by task
 
+- [Scaleway Mac mini alternatives and live stock](https://roomier.dev/mac/scaleway-mac-mini-out-of-stock?from=github)
+- [Dedicated Mac mini as a GitHub Actions runner](https://roomier.dev/mac/mac-mini-as-a-github-runner?from=github)
+- [Dedicated Mac mini for Claude Code and coding agents](https://roomier.dev/mac/mac-mini-for-claude-code?from=github)
+- [Which cloud Mac can you cancel early?](https://roomier.dev/mac/cancel-cloud-mac-early?from=github)
 - [Codex Cloud made your iPhone app? How to build and install it without a Mac](https://roomier.dev/mac/ios-app-without-a-mac?from=github#codex-made-my-iphone-app-how-do-i-get-it-on-my-phone) (with our free MIT SwiftUI GitHub Actions template in [Meridian-15/swiftui-ios-without-a-mac](https://github.com/Meridian-15/swiftui-ios-without-a-mac))
 - [Build an iPhone app without a Mac](https://roomier.dev/mac/ios-app-without-a-mac?from=github), including when free cloud builds are enough
 - [Run the iOS Simulator on Windows](https://roomier.dev/mac/ios-simulator-on-windows?from=github)
@@ -79,7 +97,7 @@ Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
 ## Before you pay
 
 - **Xcode 27.3 and the iPhone simulator are already on it,** ready to build, with Git, Homebrew, and Node.js. A build needs no Apple account. You only need one to sign and publish your app. [Need another version?](https://roomier.dev/docs/runner?from=github#xcode)
-- **Standard user, no `sudo`.** Xcode 27.3, the iPhone simulator, Homebrew, Android emulators, and Docker (with Colima) all work without `sudo`, and the Mac is wiped clean when your rental ends. If you need administrator rights, say so when ordering (or pass `--sudo` in the CLI) and you get your own macOS inside that Mac for the same price, with less memory (Docker Desktop, Android emulators, and the App Store don't run in that mode).
+- **Standard user, no `sudo`.** Xcode 27.3, the iPhone simulator, CocoaPods, fastlane, Flutter, Capacitor, Xcode archiving, temporary-keychain signing over SSH, Homebrew, Android emulators, and Docker (with Colima) all work without `sudo`, and the Mac is wiped clean when your rental ends (or check "Wipe it right away" when ending early). If you need administrator rights, say so when ordering (or pass `--sudo` in the CLI) and you get your own macOS inside that Mac for the same price, with less memory (Docker Desktop, Android emulators, and the App Store don't run in that mode).
 - **Location and delivery.** The Mac is in Calgary, Canada, and is usually yours in about a minute, 24 hours at the latest. When all Macs are rented, you can pre-order the next one: yours within 24 hours or an automatic full refund.
 - **Apple's rules.** One customer per Mac, at least 24 hours, and only for writing, building, and testing software. As a GitHub Actions runner: private repositories only.
 - **Looking for a Mac mini M4?** Ours is the newer M6 (12 cores). If you specifically need an M4, [see who has an M4 available and what it costs](https://roomier.dev/mac/rent-a-mac-mini-m4?from=github).
@@ -89,4 +107,4 @@ Once I have, run `npx -y roomier ssh -- sw_vers` to check that you're in.
 
 ## Who we are
 
-Roomier is made by Meridian 15 Ltd., Calgary, Canada. Public MIT build benchmarks live in [Meridian-15/ios-build-times](https://github.com/Meridian-15/ios-build-times), open pricing and queue datasets in [Meridian-15/mac-data](https://github.com/Meridian-15/mac-data), and independent listings on [SaaSHub](https://www.saashub.com/roomier-dev) and [AgentDrawer](https://agentdrawer.com/tools/roomier/). Contact: hello@roomier.dev. Not affiliated with Apple.
+Roomier is made by Meridian 15 Ltd., Calgary, Canada. Public MIT build benchmarks live in [Meridian-15/ios-build-times](https://github.com/Meridian-15/ios-build-times), open pricing and queue datasets in [Meridian-15/mac-data](https://github.com/Meridian-15/mac-data), and independent listings on [SuperCI](https://superci.dev/benchmarks/prices), [SaaSHub](https://www.saashub.com/roomier-dev), and [AgentDrawer](https://agentdrawer.com/tools/roomier/). Contact: hello@roomier.dev. Not affiliated with Apple.
